@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Quest</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-DsWM-A-I.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DL8qEZUA.css">
+</head>
+<body>
+<div id="loading" class="screen"><div class="card small"><p>Opening the book...</p></div></div>
+
+<div id="title" class="screen hidden" role="dialog" aria-labelledby="title-h">
+  <div class="card title-card">
+    <h1 id="title-h">Paper Quest</h1>
+    <p class="sub">Chapter 1: The Flat Village</p>
+    <div id="story" class="story hidden"></div>
+    <div class="row" id="title-buttons">
+      <button id="btn-new" class="btn primary">New game</button>
+      <button id="btn-continue" class="btn" hidden>Continue</button>
+    </div>
+    <div class="row hidden" id="story-buttons"><button id="btn-begin" class="btn primary">Begin</button></div>
+    <p class="how">Walk: WASD, arrow keys, or click the ground. Talk: Space or E.</p>
+    <p class="credit">Made with the papercraft kit and inspired by Papertrails, both by Shikhar (MIT License).</p>
+  </div>
+</div>
+
+<div id="hud" class="hidden">
+  <section id="quest" aria-label="Quest list"><h2>Quest</h2><ul id="quest-list"></ul></section>
+  <button id="btn-mute" class="btn icon" aria-pressed="false">Sound: on</button>
+  <div id="marker" aria-hidden="true"><div class="arrow"></div></div>
+  <button id="talk" class="btn primary hidden"></button>
+  <div id="toast" class="hidden" role="status"></div>
+</div>
+
+<div id="dialog" class="hidden" role="dialog" aria-live="polite">
+  <div class="card dialog-card">
+    <p class="who" id="dialog-who"></p>
+    <p id="dialog-text"></p>
+    <div class="row" id="dialog-buttons"></div>
+  </div>
+</div>
+
+<div id="challenge" class="screen hidden" role="dialog" aria-labelledby="ch-question">
+  <div class="card ch-card">
+    <div class="ch-head"><span id="ch-place"></span><span id="ch-count"></span></div>
+    <div id="ch-body"></div>
+    <p id="ch-feedback" role="status" aria-live="assertive"></p>
+    <div class="row" id="ch-buttons"></div>
+    <p class="keys" id="ch-keys"></p>
+  </div>
+</div>
+
+<div id="ending" class="screen hidden" role="dialog">
+  <div class="card title-card">
+    <h1>The village stands</h1>
+    <div id="ending-text" class="story"></div>
+    <div class="row"><button id="btn-again" class="btn primary">Play again</button><button id="btn-look" class="btn">Look around</button></div>
+  </div>
+</div>
+
+<div id="nogl" class="screen hidden"><div class="card small"><h2>This computer cannot show the game</h2><p>Paper Quest needs WebGL, and this browser does not have it turned on. Try Chrome, or ask your teacher for help.</p></div></div>
+<div id="stats" class="hidden"></div>
+</body>
+</html>

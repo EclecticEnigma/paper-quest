@@ -1,0 +1,10 @@
+node_modules/
+.impeccable/
+.claude/
+dist/
+.DS_Store
+._*
+BRIEF.md
+PROGRESS.md
+screenshots/*
+!screenshots/17-finale.png
